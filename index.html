@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Grand 4½ • Sainte-Foy • La Suite</title>
+<meta name="description" content="Grand 4½ meublé à Sainte-Foy dans La Suite – tout inclus, stationnement sur place, club house, gym.">
+<meta property="og:title" content="Grand 4½ • Sainte-Foy • La Suite">
+<meta property="og:description" content="Tout inclus • Stationnement intérieur • Quartier premium">
+<meta property="og:image" content="images/hero.jpg">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+*{box-sizing:border-box; margin:0; padding:0}
+body{font-family:"Helvetica Neue",sans-serif; background:#fafafa; color:#111}
+
+/* — HERO PREMIUM */
+.hero{
+  position:relative; width:100%;
+  height:85vh;
+  background:url("images/hero.jpg") center/cover no-repeat;
+  display:flex; justify-content:center; align-items:center;
+  text-align:center; padding:0 20px;
+}
+.hero::before{
+  content:"";
+  position:absolute; inset:0;
+  background:rgba(0,0,0,0.5);
+}
+.hero-content{
+  position:relative; color:white;
+  max-width:800px;
+  animation:fadeIn 1s ease-out;
+}
+.hero h1{
+  font-size:3.2rem; margin-bottom:14px;
+  letter-spacing:0.8px;
+}
+.hero p{
+  font-size:1.2rem; margin-bottom:25px;
+}
+.hero .btn{
+  background:white; color:#222;
+  padding:14px 28px; border-radius:28px;
+  font-weight:600; text-decoration:none;
+  margin:6px;
+}
+.hero .btn:hover{background:#e5e5e5}
+
+/* — INFO HERO STYLE */
+.info-hero{
+  text-align:center; padding:60px 20px;
+}
+.info-hero h2{
+  font-size:2.4rem; margin-bottom:16px;
+  letter-spacing:0.7px;
+}
+.info-hero p{
+  font-size:1.15rem; margin-bottom:12px;
+  color:#444;
+}
+.cards{display:grid; gap:20px; grid-template-columns:1fr 1fr; max-width:1000px; margin:30px auto}
+.card{
+  background:white; padding:25px; border-radius:14px; box-shadow:0px 4px 18px rgba(0,0,0,0.1)
+}
+.card h3{margin-bottom:12px; color:#1f2937}
+
+/* — CAROUSEL */
+.carousel{
+  position:relative; max-width:1000px; margin:40px auto;
+  overflow:hidden; border-radius:12px;
+}
+.carousel img{width:100%; display:none}
+.carousel img.active{display:block}
+
+/* — MAP */
+.map iframe{width:100%;height:350px;border-radius:12px;border:none}
+
+/* — FORM */
+form input,form textarea{
+  width:100%; padding:14px;
+  margin:10px 0; border-radius:8px; border:1px solid #ccc
+}
+form button{
+  padding:12px 20px;
+  background:#1f2937; color:white;
+  border:none; border-radius:8px; cursor:pointer;
+}
+
+/* — Language toggle */
+.lang-toggle{position:fixed; top:20px; right:20px; z-index:10;}
+.lang-toggle button{
+  padding:8px 12px; margin-left:8px;
+  border:none; border-radius:8px;
+  background:white; color:#222;
+  font-weight:600; cursor:pointer;
+}
+
+/* — WhatsApp */
+.whatsapp{
+  position:fixed; bottom:22px; right:22px;
+  background:#25D366; padding:16px;
+  border-radius:50%; font-size:22px;
+  text-decoration:none; color:white
+}
+
+/* — Animations */
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(14px)}
+  to{opacity:1; transform:translateY(0)}
+}
+</style>
+</head>
+
+<body>
+
+<div class="lang-toggle">
+  <button onclick="setLang('fr')">FR</button>
+  <button onclick="setLang('en')">EN</button>
+</div>
+
+<!-- Premium hero -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Grand 4½ • La Suite • Sainte-Foy</h1>
+    <p>Tout inclus • Stationnement intérieur • Quartier premium</p>
+    <a href="#details" class="btn">Voir détails</a>
+    <a href="#contact" class="btn">Contact</a>
+  </div>
+</section>
+
+<!-- Info hero style -->
+<section class="info-hero" id="details">
+  <div id="fr">
+    <h2>Appartement & Commodités</h2>
+    <p>Grand 4½ meublé, chauffé, tout inclus avec stationnement intérieur dans La Suite — une communauté haut de gamme à Sainte-Foy.</p>
+    <p>Disponibilité dès le 10 avril | Loyer : 2 116 $ / mois</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Caractéristiques</h3>
+        <ul>
+          <li>Immense aire ouverte</li>
+          <li>2 grandes chambres</li>
+          <li>Salle de bain séparée</li>
+          <li>Meublé & chauffé</li>
+          <li>Électroménagers inclus</li>
+          <li>Stationnement souterrain</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Immeuble & Services</h3>
+        <ul>
+          <li>Gym & Club House</li>
+          <li>Jardins & sentiers communautaires</li>
+          <li>Insonorisation premium</li>
+          <li>Accès sécurisé</li>
+          <li>Animaux acceptés (conditions)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="en" style="display:none">
+    <h2>Apartment & Amenities</h2>
+    <p>Large furnished 4½, all inclusive with indoor parking in La Suite — premium living in Sainte-Foy.</p>
+    <p>Available April 10 | Rent: $2,116 / month</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Features</h3>
+        <ul>
+          <li>Large open space</li>
+          <li>2 big bedrooms</li>
+          <li>Separate bathroom</li>
+          <li>Furnished & all inclusive</li>
+          <li>Appliances included</li>
+          <li>Indoor parking</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Building Amenities</h3>
+        <ul>
+          <li>Gym & Club House</li>
+          <li>Community gardens & trails</li>
+          <li>Premium soundproofing</li>
+          <li>Secure access</li>
+          <li>Pet friendly options</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Carousel -->
+<section class="carousel">
+  <img src="images/photo1.jpg" class="active">
+  <img src="images/photo2.jpg">
+  <img src="images/photo3.jpg">
+  <img src="images/photo4.jpg">
+  <img src="images/photo5.jpg">
+  <img src="images/photo6.jpg">
+  <img src="images/photo7.jpg">
+  <img src="images/photo8.jpg">
+  <img src="images/photo9.jpg">
+  <img src="images/photo10.jpg">
+  <img src="images/photo11.jpg">
+</section>
+
+<!-- Map -->
+<section class="info-hero">
+  <h2>📍 Où c’est situé</h2>
+  <div class="map">
+    <iframe src="https://www.google.com/maps?q=940%20rue%20de%20Beauregard%20Sainte-Foy&output=embed"></iframe>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="info-hero" id="contact">
+  <h2>📨 Contact</h2>
+  <form action="mailto:your@email.com" method="post" enctype="text/plain">
+    <input type="text" name="name" placeholder="Nom / Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <textarea name="message" placeholder="Votre message"></textarea>
+    <button type="submit">Envoyer</button>
+  </form>
+</section>
+
+<a class="whatsapp" href="https://wa.me/14182628411" target="_blank">💬</a>
+
+<script>
+// Carousel
+let i = 0;
+const sl = document.querySelectorAll('.carousel img');
+setInterval(() => {
+  sl[i].classList.remove('active');
+  i = (i + 1) % sl.length;
+  sl[i].classList.add('active');
+}, 3000);
+
+// Language toggle
+function setLang(lang) {
+  document.getElementById("fr").style.display = lang==="fr"?"block":"none";
+  document.getElementById("en").style.display = lang==="en"?"block":"none";
+}
+</script>
+
+</body>
+</html>
+
