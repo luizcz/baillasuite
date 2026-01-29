@@ -9,6 +9,7 @@
 <meta property="og:image" content="images/hero.jpg">
 <meta property="og:type" content="website">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://site-assets.fontawesome.com/releases/v6.5.2/css/all.css" rel="stylesheet">
 
 <style>
 :root{
@@ -154,6 +155,12 @@ a{color:var(--navy)}
   color:var(--muted);
   font-size:0.9rem;
 }
+.feat i{
+  font-size:28px;
+  flex:0 0 28px;
+  color:var(--navy);
+  margin-top:2px;
+}
 
 /* === CARDS GRID === */
 .cards{
@@ -202,6 +209,155 @@ a{color:var(--navy)}
   margin:20px 0;
 }
 
+/* === VIDEO SECTION === */
+.video-container{
+  position:relative;
+  padding-bottom:56.25%;
+  height:0;
+  overflow:hidden;
+  border-radius:14px;
+  box-shadow:var(--shadow);
+}
+.video-container iframe{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  border:0;
+}
+
+/* === FLOOR PLAN SECTION === */
+.plan-section{
+  display:grid;
+  grid-template-columns:1.2fr 0.9fr;
+  gap:28px;
+  align-items:start;
+  margin:40px 0;
+}
+@media (max-width:900px){
+  .plan-section{grid-template-columns:1fr}
+}
+
+.hero-left{
+  padding:28px;
+}
+
+.hero-title{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  flex-wrap:wrap;
+  margin-bottom:16px;
+}
+
+.h1{
+  margin:8px 0 6px;
+  font-size:clamp(24px,4.2vw,38px);
+  line-height:1.1;
+  color:var(--navy);
+}
+
+.badges{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:16px;
+}
+
+.badge{
+  border:1px dashed #d9d9d9;
+  border-radius:999px;
+  padding:8px 12px;
+  font-weight:600;
+  font-size:0.9rem;
+}
+
+.hero-right{
+  background:linear-gradient(180deg,var(--navy),var(--navy-2));
+  color:#fff;
+  border-radius:18px;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+
+.right-body{
+  padding:22px;
+}
+
+.addr{
+  font-weight:700;
+  margin:8px 0 16px;
+  line-height:1.5;
+}
+
+.metric{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:14px;
+  padding:14px;
+  margin:12px 0;
+}
+
+.metric .n{
+  display:block;
+  font-size:22px;
+  font-weight:800;
+  margin-bottom:8px;
+}
+
+.metric .note{
+  font-size:0.9rem;
+  margin-top:8px;
+  opacity:0.9;
+}
+
+.mini-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin:16px 0;
+}
+
+.ph{
+  border-radius:14px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.15);
+  padding:0;
+  display:grid;
+  place-items:center;
+  background:#fff;
+  margin-top:16px;
+}
+
+.ph img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+.ph--square{
+  aspect-ratio:1 / 1;
+}
+
+.cta{
+  margin-top:auto;
+  padding:18px;
+  border-top:1px solid rgba(255,255,255,.15);
+  display:grid;
+  gap:12px;
+}
+
+.contact-note{
+  font-size:1.1rem;
+  font-style:italic;
+  margin-bottom:8px;
+  text-align:center;
+}
+
 /* === CAROUSEL === */
 .carousel{
   position:relative;
@@ -229,33 +385,6 @@ a{color:var(--navy)}
   width:100%;
   height:400px;
   border:none;
-}
-
-/* === CONTACT FORM === */
-form{
-  max-width:600px;
-  margin:30px auto;
-}
-form input, form textarea{
-  width:100%;
-  padding:14px;
-  margin:10px 0;
-  border-radius:8px;
-  border:1px solid #ccc;
-  font-family:inherit;
-}
-form button{
-  padding:14px 28px;
-  background:var(--navy);
-  color:white;
-  border:none;
-  border-radius:8px;
-  cursor:pointer;
-  font-weight:700;
-  transition:all 0.3s;
-}
-form button:hover{
-  background:var(--navy-2);
 }
 
 /* === LANGUAGE TOGGLE === */
@@ -424,7 +553,7 @@ footer{
     </div>
 
     <div id="en" style="display:none">
-      <div class="promo">Available April 10 • Rent: $2,116 / month</div>
+      <div class="promo">Available April 15 • Rent: $2,116 / month</div>
       
       <h2>Apartment & Amenities</h2>
       <p>Large furnished 4½, all inclusive with indoor parking in La Suite – premium living in Sainte-Foy.</p>
@@ -480,6 +609,176 @@ footer{
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- YouTube Video Section -->
+  <section class="card" id="fr-video">
+    <h2 style="color:var(--navy); margin-bottom:20px;">🎥 Visite vidéo de La Suite</h2>
+    <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/LmWUWrru22s?start=8" title="Visite vidéo de La Suite" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section class="card" id="en-video" style="display:none">
+    <h2 style="color:var(--navy); margin-bottom:20px;">🎥 Video Tour of La Suite</h2>
+    <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/LmWUWrru22s?start=8" title="Video tour of La Suite" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Floor Plan Section -->
+  <section id="fr-plan">
+    <div class="plan-section">
+      <article class="card hero-left">
+        <div class="hero-title">
+          <span class="pill">APPARTEMENT 4½</span>
+          <span class="pill" style="background:#eef2ff;color:#1f3a5f">LA SUITE</span>
+        </div>
+        <h1 class="h1">940 rue de Beauregard</h1>
+        <h1 class="h1">Sainte-Foy, QC</h1>
+        <h1 class="h1">Immeuble La Suite</h1>
+        <p class="sub">Spacieux 4½ avec <strong>2 chambres</strong>, lumineux, tout inclus.</p>
+
+        <div class="features">
+          <div class="feat">
+            <i class="far fa-building"></i>
+            <div><strong>Appartement 4½</strong><br><span class="sub">Aire ouverte spacieuse</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-volume-mute"></i>
+            <div><strong>Insonorisation supérieure</strong><br><span class="sub">Confort et tranquillité</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-snowflake"></i>
+            <div><strong>Air climatisé</strong><br><span class="sub">Confort toute l'année</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-car"></i>
+            <div><strong>Stationnement intérieur</strong><br><span class="sub">Inclus</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-dumbbell"></i>
+            <div><strong>Gym & Club House</strong><br><span class="sub">Sur place</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-leaf"></i>
+            <div><strong>Jardins communautaires</strong><br><span class="sub">Espaces verts</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-fire"></i>
+            <div><strong>Chauffage inclus</strong><br><span class="sub">Électricité & eau chaude</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-kitchen-set"></i>
+            <div><strong>Électroménagers inclus</strong><br><span class="sub">5 appareils neufs</span></div>
+          </div>
+        </div>
+
+        <div class="badges">
+          <span class="badge">✓ Tout inclus : électricité, chauffage, eau chaude, air climatisé</span>
+        </div>
+      </article>
+
+      <aside class="hero-right">
+        <div class="promo">Bail à céder</div>
+        <div class="right-body">
+          <div class="addr">Disponible dès le <strong>15 avril 2025</strong></div>
+          <div class="metric">
+            <span class="n">Loyer : <strong>2 116 $ / mois</strong></span>
+            <p class="note">Tout inclus : électricité, chauffage, eau chaude, air climatisé et 5 électroménagers.</p>
+          </div>
+          <div class="mini-grid">
+            <div class="metric"><span class="n">± 900 pi²</span><span>Superficie</span></div>
+            <div class="metric"><span class="n">2 chambres</span><span>Bien réparties</span></div>
+          </div>
+          <div class="ph ph--square" role="img">
+            <img src="images/plan.jpg" alt="Plan de l'appartement">
+          </div>
+        </div>
+        <div class="cta">
+          <div class="contact-note">Contactez-nous pour une visite !</div>
+          <a class="btn call" href="tel:+14182628411"><i class="fa-solid fa-phone"></i> (418) 262-8411</a>
+          <a class="btn visit" href="https://wa.me/14182628411" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="en-plan" style="display:none">
+    <div class="plan-section">
+      <article class="card hero-left">
+        <div class="hero-title">
+          <span class="pill">4½ APARTMENT</span>
+          <span class="pill" style="background:#eef2ff;color:#1f3a5f">LA SUITE</span>
+        </div>
+        <h1 class="h1">940 rue de Beauregard</h1>
+        <h1 class="h1">Sainte-Foy, QC</h1>
+        <h1 class="h1">La Suite Building</h1>
+        <p class="sub">Spacious 4½ with <strong>2 bedrooms</strong>, bright, all inclusive.</p>
+
+        <div class="features">
+          <div class="feat">
+            <i class="far fa-building"></i>
+            <div><strong>4½ Apartment</strong><br><span class="sub">Spacious open area</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-volume-mute"></i>
+            <div><strong>Superior soundproofing</strong><br><span class="sub">Comfort and tranquility</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-snowflake"></i>
+            <div><strong>Air conditioning</strong><br><span class="sub">Year-round comfort</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-car"></i>
+            <div><strong>Indoor parking</strong><br><span class="sub">Included</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-dumbbell"></i>
+            <div><strong>Gym & Club House</strong><br><span class="sub">On site</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-leaf"></i>
+            <div><strong>Community gardens</strong><br><span class="sub">Green spaces</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-fire"></i>
+            <div><strong>Heating included</strong><br><span class="sub">Electricity & hot water</span></div>
+          </div>
+          <div class="feat">
+            <i class="far fa-kitchen-set"></i>
+            <div><strong>Appliances included</strong><br><span class="sub">5 new appliances</span></div>
+          </div>
+        </div>
+
+        <div class="badges">
+          <span class="badge">✓ All inclusive: electricity, heating, hot water, air conditioning</span>
+        </div>
+      </article>
+
+      <aside class="hero-right">
+        <div class="promo">Lease Transfer</div>
+        <div class="right-body">
+          <div class="addr">Available from <strong>April 15, 2025</strong></div>
+          <div class="metric">
+            <span class="n">Rent: <strong>$2,116 / month</strong></span>
+            <p class="note">All inclusive: electricity, heating, hot water, air conditioning and 5 appliances.</p>
+          </div>
+          <div class="mini-grid">
+            <div class="metric"><span class="n">± 900 sq ft</span><span>Surface area</span></div>
+            <div class="metric"><span class="n">2 bedrooms</span><span>Well distributed</span></div>
+          </div>
+          <div class="ph ph--square" role="img">
+            <img src="images/plan.jpg" alt="Apartment floor plan">
+          </div>
+        </div>
+        <div class="cta">
+          <div class="contact-note">Contact us for a visit!</div>
+          <a class="btn call" href="tel:+14182628411"><i class="fa-solid fa-phone"></i> (418) 262-8411</a>
+          <a class="btn visit" href="https://wa.me/14182628411" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        </div>
+      </aside>
     </div>
   </section>
 
@@ -556,7 +855,7 @@ footer{
 
 <a class="whatsapp" href="https://wa.me/14182628411" target="_blank">💬</a>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
 // Carousel
 let i = 0;
 const sl = document.querySelectorAll('.carousel img');
@@ -572,10 +871,27 @@ function setLang(lang) {
   document.getElementById("fr").style.display = lang==="fr"?"block":"none";
   document.getElementById("en").style.display = lang==="en"?"block":"none";
   
+  // Video section
+  document.getElementById("fr-video").style.display = lang==="fr"?"block":"none";
+  document.getElementById("en-video").style.display = lang==="en"?"block":"none";
+  
+  // Floor plan section
+  document.getElementById("fr-plan").style.display = lang==="fr"?"block":"none";
+  document.getElementById("en-plan").style.display = lang==="en"?"block":"none";
+  
   // Nearby section
   document.getElementById("fr-nearby").style.display = lang==="fr"?"block":"none";
   document.getElementById("en-nearby").style.display = lang==="en"?"block":"none";
   
   // Map headings
   document.getElementById("fr-map").style.display = lang==="fr"?"block":"none";
-  document.getElementById("en-map").style.display = lang==="en"
+  document.getElementById("en-map").style.display = lang==="en"?"block":"none";
+  
+  // Contact headings
+  document.getElementById("fr-contact").style.display = lang==="fr"?"block":"none";
+  document.getElementById("en-contact").style.display = lang==="en"?"block":"none";
+}
+</script>
+
+</body>
+</html>
